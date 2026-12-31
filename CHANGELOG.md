@@ -6,6 +6,11 @@ with a few lines about Tenshi before them.
 
 ## [Unreleased]
 
+## [1.0.0-rc.16] - 2027-01-01
+
+### ✨ New
+- **Tenshi has been rebuilt.** This version has ended: uninstall it and get the new Tenshi from tenshimeter.com.
+
 ## [1.0.0-rc.15] - 2026-11-21
 
 ### 🔧 Improved
